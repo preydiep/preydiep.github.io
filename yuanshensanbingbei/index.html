@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原神散兵被挠痒痒_散兵同人趣谈_须弥流浪者互动</title>
+<meta name="description" content="原神散兵被挠痒痒同人专题：收录散兵（流浪者）被挠痒痒的趣味场景解读、同人创作灵感、角色性格分析与互动文化观察，欢迎阅读收藏。">
+<meta name="keywords" content="原神散兵被挠痒痒,散兵同人,流浪者,须弥,同人创作">
+<meta name="author" content="散兵同人趣谈编辑部">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4f5bd5;
+  --brand-deep:#2d3690;
+  --brand-soft:#e8eaff;
+  --accent:#c86bff;
+  --ink:#1b1d2b;
+  --ink-soft:#4a4e69;
+  --line:#dfe2f2;
+  --bg:#f7f8ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(45,54,144,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand-soft);color:var(--brand-deep);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  color:#fff;font-size:.85rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.5rem 0;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 30%,#a68bff,#4f5bd5 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+}
+.navlinks{display:flex;align-items:center;gap:1.15rem;list-style:none;margin:0;padding:0;font-size:.95rem;}
+.navlinks a{color:var(--ink-soft);font-weight:600;padding:.3rem .1rem;border-bottom:2px solid transparent;transition:.25s;}
+.navlinks a:hover,.navlinks a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none;}
+.burger{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  font-size:1.35rem;line-height:1;border-radius:12px;padding:.45rem .7rem;cursor:pointer;font-weight:700;
+}
+
+/* 搜索条 */
+.toolrow{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;padding:.7rem 0 .2rem;}
+.searchbox{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .55rem .35rem .9rem;
+  box-shadow:0 3px 12px rgba(45,54,144,.06);
+}
+.searchbox input{
+  flex:1;border:0;outline:0;background:transparent;font-size:.95rem;color:var(--ink);font-family:inherit;padding:.3rem 0;
+}
+.searchbox button{
+  border:0;border-radius:999px;padding:.42rem .95rem;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-family:inherit;font-size:.9rem;transition:.2s;
+}
+.searchbox button:hover{background:var(--brand-deep);}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap;}
+.tagbtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .8rem;font-size:.83rem;cursor:pointer;font-family:inherit;transition:.2s;font-weight:600;
+}
+.tagbtn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tagbtn[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);padding:.2rem 0 .5rem;}
+
+/* 主视觉 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(200,107,255,.22),transparent 62%),
+    radial-gradient(760px 380px at 92% 8%,rgba(79,91,213,.22),transparent 65%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;letter-spacing:.4px;
+}
+h1{font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:-.4px;}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(200,107,255,.28) 0);}
+.hero p{color:var(--ink-soft);margin:0 0 1.2rem;max-width:52ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.35rem;font-weight:700;font-size:.94rem;cursor:pointer;font-family:inherit;transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(79,91,213,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;text-align:center;}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 通用区块 */
+section.block{padding:clamp(2.2rem,5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.35rem 0 .6rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt{background:linear-gradient(180deg,#ffffff,#f2f4ff 60%,#ffffff);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9cef7;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-soft);}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.15rem .65rem;font-weight:700;}
+h3{font-size:1.06rem;line-height:1.5;margin:0;}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.4rem;flex-wrap:wrap;}
+.mini{
+  background:#f3f4fd;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .72rem;font-size:.8rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini.on{background:#fff0fb;border-color:var(--accent);color:#a0229a;}
+.mini.liked{background:#eef0ff;border-color:var(--brand);color:var(--brand-deep);}
+
+/* 人物面板 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:5/4;object-fit:cover;}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin:1.1rem 0 0;}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .85rem;}
+.fact b{display:block;color:var(--brand-deep);font-size:.95rem;}
+.fact span{font-size:.84rem;color:var(--ink-soft);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.3rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--brand);letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .25rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .9rem;transition:.2s;}
+details.qa[open]{border-color:#c9cef7;box-shadow:var(--shadow);}
+details.qa summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.qa summary::-webkit-details-marker{display:none;}
+details.qa summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:.2s;}
+details.qa[open] summary::after{content:"–";}
+details.qa p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.comment-list li{border-left:3px solid var(--brand-soft);padding-left:.85rem;}
+.comment-list b{color:var(--brand-deep);font-size:.92rem;}
+.comment-list span{font-size:.78rem;color:var(--ink-soft);margin-left:.4rem;}
+.comment-list p{margin:.15rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+.hidden{display:none !important;}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,var(--accent));
+  color:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.9);max-width:60ch;margin:0 auto 1.3rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);backdrop-filter:blur(4px);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.25);}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta .btn-primary:hover{background:#f0f1ff;}
+
+/* 页脚 */
+footer.site{background:#1c1f3b;color:#c7cbe8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+footer.site h2{color:#fff;font-size:1.05rem;margin:0 0 .7rem;}
+footer.site a{color:#c7cbe8;}
+footer.site a:hover{color:#fff;}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem;}
+.fgrid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.fgrid p{font-size:.9rem;margin:0 0 .6rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 浮层 */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,26,48,.55);display:grid;place-items:center;padding:1rem;z-index:300;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:20px;max-width:min(520px,92vw);width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(20,24,60,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .6rem;}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .8rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;font-family:inherit;font-size:.93rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .fgrid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .navlinks{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(45,54,144,.12);
+  }
+  .navlinks.open{display:flex;}
+  .navlinks a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line);}
+  .g3,.g2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .facts{grid-template-columns:1fr;}
+  .fgrid{grid-template-columns:1fr;}
+  .topbar .wrap{font-size:.78rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>原神散兵同人趣谈 · 非官方爱豆向文化观察</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="原神散兵被挠痒痒 首页">
+        <span class="logo-mark" aria-hidden="true">散</span>
+        <span>原神散兵被挠痒痒</span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">☰</button>
+      <nav aria-label="主导航">
+        <ul class="navlinks" id="navlinks">
+          <li><a href="#top">首页</a></li>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#profile">角色档案</a></li>
+          <li><a href="#drafts">创作笔记</a></li>
+          <li><a href="#timeline">同人时间线</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">读者留言</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="toolrow">
+      <div class="searchbox">
+        <label class="sr" for="q">搜索条目</label>
+        <input id="q" type="search" placeholder="搜索：散兵、挠痒痒、须弥、同人图…" autocomplete="off">
+        <button type="button" id="qBtn">搜索</button>
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+        <button class="tagbtn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tagbtn" data-tag="趣谈" aria-pressed="false">趣谈</button>
+        <button class="tagbtn" data-tag="角色" aria-pressed="false">角色</button>
+        <button class="tagbtn" data-tag="创作" aria-pressed="false">创作</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">共收录 6 条「原神散兵被挠痒痒」相关阅读条目。</p>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">同人文化 · 趣味解读</span>
+      <h1>原神散兵被挠痒痒：一位<em>嘴硬人偶</em>的可爱破防瞬间</h1>
+      <p>「原神散兵被挠痒痒」是散兵（流浪者）同人圈里持续升温的轻喜题材。本篇从角色设定、名场面重构、创作思路与互动文化四个角度出发，梳理这一趣味想象为何经久不衰，也为同人作者提供可落地的灵感线索。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#scenes">开始阅读名场面</a>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3</b><span>经典破防场景</span></div>
+        <div class="stat"><b>12</b><span>角色性格关键词</span></div>
+        <div class="stat"><b>286</b><span>读者趣味投票</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=1000&q=70" alt="梦幻紫蓝光晕背景，用于展示原神散兵被挠痒痒同人题材的幻想氛围" width="1000" height="750" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="scenes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Hello Scenes</span>
+      <h2>三个属于散兵的「被挠痒痒」名场面</h2>
+      <p>散兵的人设核心是尖锐、自负与不信任，而「被挠痒痒」恰是拆解这层外壳的温柔手段。以下三个场景在同人创作中被反复重写，各自对应一种情绪落点。</p>
+    </div>
+
+    <div class="grid g3" id="cardGrid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色中的须弥沙漠剪影，对应散兵在须弥被同伴玩笑式挠痒痒的露营场景" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">露营趣谈</span><span>场景一</span></div>
+          <h3>篝火边的一次「意外」</h3>
+          <p>沙漠夜风里，同行者以「检查人偶是否怕痒」为由伸出手。散兵嘴上说着无聊，肩膀却诚实地缩了一下，这类反差点正是同人图最常捕捉的瞬间。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景一点赞">♡ 点赞 <span>42</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景一">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="星空下的纸鹤与光点，象征散兵被挠痒痒同人中清风与符纸的意象" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">角色心理</span><span>场景二</span></div>
+          <h3>符纸与指尖的较量</h3>
+          <p>当清风带着符纸擦过他的颈侧，散兵的第一反应是召出风场把人推开。可越克制的反应，越让围观者觉得「原神散兵被挠痒痒」这一设定充满张力。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景二点赞">♡ 点赞 <span>57</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景二">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="紫色调的室内光影与布料，表现散兵被困在宫殿须弥式帷幔间被玩笑逗弄的画面" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">剧情延伸</span><span>场景三</span></div>
+          <h3>帷幔后的「停手宣言」</h3>
+          <p>场景设定在教令院的资料室，为阻止散兵继续翻旧账，大家决定用最没杀伤力的方式让他冷静。经典台词是：「你，立刻，停——手。」而笑声出卖了一切。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景三点赞">♡ 点赞 <span>35</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景三">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="薄雾中的山脊与风，呼应散兵流浪者身份与风吹过时的痒意主题" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">设定拆解</span><span>场景四</span></div>
+          <h3>人偶到底怕不怕痒</h3>
+          <p>从设定出发，人偶躯体并无常人神经，但问题在于「被当作人对待」这件事本身。同人作者常借挠痒痒讨论散兵对人身份的渴望，让玩笑背后多一点余味。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景四点赞">♡ 点赞 <span>61</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景四">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="暖色花丛与柔和日光，代表散兵同人图中的治愈向被挠痒痒场景氛围" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">创作技巧</span><span>场景五</span></div>
+          <h3>如何写好九秒的破防</h3>
+          <p>把「挠痒痒」写成喜剧，关键在于时间差：前置的对峙越冷，后半的笑声越有冲击。建议用第一人称短句记录散兵的心理活动，节奏会像他本人一样锋利。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景五点赞">♡ 点赞 <span>28</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景五">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="湖面倒映天空的清晨，对应散兵在旅行后与同伴相处的轻松日常" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="pill">互动文化</span><span>场景六</span></div>
+          <h3>为什么大家爱看散兵破防</h3>
+          <p>「原神散兵被挠痒痒」之所以能成为长期话题，是因为它同时满足了粉丝对角色温柔一面的想象，以及对其高傲外壳被击穿的轻微叛逆感，属于典型的同人治愈梗。</p>
+          <div class="card-foot">
+            <button class="mini like" data-like="1" type="button" aria-label="为场景六点赞">♡ 点赞 <span>73</span></button>
+            <button class="mini fav" type="button" aria-pressed="false" aria-label="收藏场景六">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="profile">
+  <div class="wrap split">
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="深蓝夜空下的旅行者剪影，象征散兵作为流浪者的角色气质" width="900" height="720" loading="lazy">
+    </figure>
+    <div>
+      <span class="eyebrow">角色档案</span>
+      <h2>散兵 / 流浪者：嘴硬背后的柔软设定</h2>
+      <p>散兵早在稻妻时期便以愚人众执行官的身份登场，其后经须弥剧情揭晓人偶与雷神影的渊源，最终以「流浪者」之名踏上新的行旅。无论是尖锐的毒舌、对人情的不信任，还是对自我身份的执念，都构成了「被挠痒痒」这类轻松题材的反差基础。</p>
+      <p>在同人叙事中，他越是坚称「无聊」「别碰我」，读者越能从中读到一层被压抑的亲密渴望。这种「拒绝式接受」的表达，正是原神散兵被挠痒痒题材最耐写的部分。</p>
+      <div class="facts">
+        <div class="fact"><b>身份</b><span>人偶，后以流浪者行于世</span></div>
+        <div class="fact"><b>气质</b><span>骄矜、毒舌、外冷内钝</span></div>
+        <div class="fact"><b>舞台</b><span>稻妻往事与须弥风沙交织</span></div>
+        <div class="fact"><b>同人标签</b><span>反差萌、破防、治愈向</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="drafts">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Creation Notes</span>
+      <h2>同人创作笔记：如何让一次挠痒痒写得动人</h2>
+      <p>想写「原神散兵被挠痒痒」，与其堆砌动作，不如先把人物关系摆正。以下四条笔记来自同人作者的常见经验整理，适用于短篇、分镜脚本与插画配文。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card" style="padding:0">
+        <div class="card-body">
+          <h3>一、先写「他为什么不肯笑」</h3>
+          <p>散兵的抗拒不是害羞，而是对失控的警惕。把心理防线写在台词之前，读者才会理解那一声短促的笑有多珍贵。可以在开场用三句话交代他正处在必须维持冷静的场合，随后让一只手指打破局面。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0">
+        <div class="card-body">
+          <h3>二、用风的意象代替直接的肢体描写</h3>
+          <p>流浪者与风相伴，风既是武器也是软肋。让风掠过颈侧、掀动衣角，比直接写「胳肢窝」更能保留角色的体面，也更贴合散兵同人圈偏爱的克制美学。画面留白，情绪反而更满。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0">
+        <div class="card-body">
+          <h3>三、结尾一定要回到他的「高傲」</h3>
+          <p>破防之后不能只剩可爱，否则人物会崩塌。最理想的双结局是：他恢复冷淡，丢下一句「幼稚」，却在转身时把耳边残留的触感记了下来。这种收束方式让散兵还是散兵，趣谈才是趣谈。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0">
+        <div class="card-body">
+          <h3>四、配图色调建议</h3>
+          <p>散兵同人插画常用紫、靛、冷白作为主色，加入一点暖金作为反差光源。被挠痒痒的名场面尤其适合斜向构图：一只手入画，角色身体后倾，光从侧上方落下，画面会更有呼吸感。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Timeline</span>
+      <h2>「散兵被挠痒痒」同人话题演进时间线</h2>
+      <p>从最初零散的短篇段子，到形成稳定的创作标签，这一趣味题材经历了几个明显的阶段，也折射出玩家对散兵角色理解的加深。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2023-02">2023 年 2 月</time>
+        <h3>梗的萌芽：一句台词引发二创</h3>
+        <p>较早的讨论集中在「人偶是否怕痒」这个设定漏洞上，玩家以玩笑方式探讨角色身体构造，几条短评意外催生了首批对话式小短文。</p>
+      </li>
+      <li>
+        <time datetime="2024-05">2024 年 5 月</time>
+        <h3>插画接力：从文本走向视觉</h3>
+        <p>紫调冷光的散兵插画开始成批涌现，画手们把「被挠痒痒」处理成克制又好笑的一瞬，标签传播速度明显加快，本页收录的多数名场面都源于这一阶段。</p>
+      </li>
+      <li>
+        <time datetime="2025-09">2025 年 9 月</time>
+        <h3>分类细化：治愈向与搞笑向分流</h3>
+        <p>创作者逐渐把题材拆成「纯喜剧」「角色心理」「日常治愈」三条路线，讨论也从单一梗图转向对散兵人格的细致解读，作品质量明显提升。</p>
+      </li>
+      <li>
+        <time datetime="2026-12">2026 年 12 月</time>
+        <h3>当下：温和而稳定的长线话题</h3>
+        <p>如今「原神散兵被挠痒痒」已是一个扎根于散兵同人土壤的轻喜标签，周期性出现新作，粉丝对其接受度更高，也更关注其中的情感层次而非仅止于搞笑。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于「原神散兵被挠痒痒」的常见问答</h2>
+      <p>针对读者最常问的几个问题，我们整理出以下内容，点击标题即可展开或收起。</p>
+    </div>
+    <div class="faq">
+      <details class="qa" open>
+        <summary>散兵被挠痒痒是否属于角色设定的一部分？</summary>
+        <p>它属于同人创作的趣味延伸，并非官方剧情设定。创作者通常借这个人偶与人类身份之间的缝隙展开想象，让角色的防备在轻松情境中被短暂卸下。</p>
+      </details>
+      <details class="qa">
+        <summary>为什么这个题材容易传播？</summary>
+        <p>因为它以极低的成本制造了强烈的反差：一个以毒舌与冷漠著称的角色，在毫无威胁的触碰面前露出破绽。这种反差既好记又易二次创作，天然适合短篇与插画。</p>
+      </details>
+      <details class="qa">
+        <summary>想入门同人创作，应该从哪个场景写起？</summary>
+        <p>建议从「露营篝火」这种低冲突场景开始。人物关系不需要复杂铺垫，只需一两句争执就能自然过渡到玩笑式互动，对新手最友好。</p>
+      </details>
+      <details class="qa">
+        <summary>本页内容可以用于二次创作参考吗？</summary>
+        <p>本页为趣味解读与创作思路整理，欢迎作为灵感参考。涉及具体角色时，请尊重原作世界观与人物性格，避免过度简化人物逻辑。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="comments">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Comments</span>
+      <h2>读者留言与互动</h2>
+      <p>看看同好们如何评价这一题材，也可以展开更多留言参与讨论。</p>
+    </div>
+    <div class="comment-box">
+      <ul class="comment-list" id="commentList">
+        <li>
+          <b>风起时</b><span>2026-12-01</span>
+          <p>看到篝火那个场景直接笑出声，散兵一边说无聊一边缩肩膀的画面太有画面感了。</p>
+        </li>
+        <li>
+          <b>须弥小账本</b><span>2026-11-28</span>
+          <p>我一直觉得这类题材最好的地方，是它让散兵的防备短暂放下了，而不是单纯搞笑。</p>
+        </li>
+      </ul>
+      <ul class="comment-list hidden" id="moreComments">
+        <li>
+          <b>纸鹤不飞</b><span>2026-11-24</span>
+          <p>创作笔记第四条太对了，紫色加一点暖金光，画面一下子就活了。</p>
+        </li>
+        <li>
+          <b>夜半清光</b><span>2026-11-20</span>
+          <p>「你，立刻，停——手。」这句台词我已经脑补出语气了，收藏了。</p>
+        </li>
+        <li>
+          <b>流浪者观察员</b><span>2026-11-15</span>
+          <p>喜欢结尾回到高傲的写法，这样散兵才还是散兵，趣谈也有余味。</p>
+        </li>
+      </ul>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+        <button class="btn btn-ghost" type="button" id="moreBtn" aria-expanded="false">展开更多留言</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给同好</button>
+        <button class="btn btn-ghost" type="button" id="authorBtn">作者信息</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="cta">
+      <h2>把你的散兵趣谈写下来</h2>
+      <p>如果你也有关于「原神散兵被挠痒痒」的脑洞，欢迎通过投稿入口分享。我们会在下一期专题中挑选有趣的角度，与更多同好一起阅读。</p>
+      <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="button" id="submitBtn">进入投稿入口</button>
+        <button class="btn btn-ghost" type="button" id="topBtn2">回到页面顶部</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h2>原神散兵被挠痒痒</h2>
+        <p>一个专注散兵同人趣味题材的阅读与创作灵感页面，围绕流浪者的人物气质，整理轻松、克制、有层次的同人解读。</p>
+      </div>
+      <div>
+        <h2>快速导航</h2>
+        <ul>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#profile">角色档案</a></li>
+          <li><a href="#drafts">创作笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>相关话题</h2>
+        <ul>
+          <li><a href="#scenes">散兵同人趣谈</a></li>
+          <li><a href="#profile">流浪者角色解析</a></li>
+          <li><a href="#drafts">须弥场景灵感</a></li>
+          <li><a href="#timeline">同人话题时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>关于本站</h2>
+        <p>页面内容为同人向趣味整理，与游戏官方无关。欢迎读者留言交流，共同维护友善的创作讨论氛围。</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 原神散兵被挠痒痒同人趣谈 · 非官方粉丝页面</span>
+      <span>关键词：原神散兵被挠痒痒_散兵同人_须弥流浪者</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div id="modalForm" class="hidden">
+      <label class="sr" for="subName">作者名</label>
+      <input id="subName" type="text" placeholder="你的署名">
+      <label class="sr" for="subText">投稿内容</label>
+      <textarea id="subText" placeholder="写下你的「原神散兵被挠痒痒」趣谈想法…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalOk">确认</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"原神散兵被挠痒痒",
+  "alternateName":"散兵同人趣谈",
+  "url":"https://example.com/yuan-shen-san-bing-bei-nao-yang-yang",
+  "description":"原神散兵被挠痒痒同人专题，整理散兵（流浪者）趣味场景解读、角色性格分析与同人创作灵感。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"散兵同人趣谈编辑部"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"原神散兵被挠痒痒同人话题"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navlinks=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navlinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 返回顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  function goTop(){window.scrollTo({top:0,behavior:'smooth'});}
+  toTop.addEventListener('click',goTop);
+  document.getElementById('topBtn2').addEventListener('click',goTop);
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快去分享给同好吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，快去分享给同好吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 点赞、收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var n=parseInt(num.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      num.textContent=liked?(n+1):(n-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢你的喜欢':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('on',!on);
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏到你的灵感清单');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var q=document.getElementById('q');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var note=document.getElementById('filterNote');
+  var currentTag='全部';
+  var tagBtns=document.querySelectorAll('.tagbtn');
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var tagEl=card.querySelector('.pill');
+      var tag=tagEl?tagEl.textContent:'';
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var okTag=(currentTag==='全部')||tag.indexOf(currentTag)>-1;
+      var show=okKw&&okTag;
+      card.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    if(kw&&visible===0){
+      note.textContent='没有找到与「'+q.value+'」相关的条目，试试搜索：散兵、须弥、挠痒痒、创作。';
+    }else if(kw||currentTag!=='全部'){
+      note.textContent='已筛选出 '+visible+' 条相关阅读条目（标签：'+currentTag+'）。';
+    }else{
+      note.textContent='共收录 '+cards.length+' 条「原神散兵被挠痒痒」相关阅读条目。';
+    }
+  }
+  document.getElementById('qBtn').addEventListener('click',function(){applyFilter();if((q.value||'').trim())showToast('已为你筛选相关内容');});
+  q.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      currentTag=btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn=document.getElementById('moreBtn');
+  var moreComments=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=moreComments.classList.toggle('hidden');
+    moreBtn.textContent=hidden?'展开更多留言':'收起留言';
+    moreBtn.setAttribute('aria-expanded',hidden?'false':'true');
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalForm=document.getElementById('modalForm');
+  var modalOk=document.getElementById('modalOk');
+  var modalMode='info';
+
+  function openModal(title,text,form){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modalForm.classList.toggle('hidden',!form);
+    modalMode=form?'submit':'info';
+    modalOk.textContent=form?'提交':'知道了';
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    setTimeout(function(){modalOk.focus();},60);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();});
+
+  modalOk.addEventListener('click',function(){
+    if(modalMode==='submit'){
+      var name=document.getElementById('subName').value.trim();
+      var text=document.getElementById('subText').value.trim();
+      if(!text){showToast('请先写点内容再提交');return;}
+      closeModal();
+      showToast((name?name+'，':'')+'投稿已收到，感谢分享你的散兵趣谈');
+      document.getElementById('subText').value='';
+    }else{
+      closeModal();
+    }
+  });
+
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者信息','散兵同人趣谈编辑部 · 编辑部共有 4 位成员，长期整理原神散兵被挠痒痒相关同人题材与角色分析，更新时间 2026 年 12 月 3 日。',false);
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+      showToast('已调起系统分享面板');
+    }else{
+      showToast('请复制当前地址，分享给同好一起阅读');
+    }
+  });
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎写下你的「原神散兵被挠痒痒」脑洞与创作想法，我们会挑选有趣的角度加入下期专题。',true);
+  });
+})();
+</script>
+</body>
+</html>
